@@ -19,3 +19,4 @@ lecturer2 = Lecturer("Anna", "Ivanova", 38, "Bulgarian", "SU", 10)
 lecturer1.print()
 print()
 lecturer2.print()
+                                                                                                                                
